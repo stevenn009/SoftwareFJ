@@ -1,0 +1,165 @@
+2026-05-09 22:42:28,675 - INFO - Sistema iniciado
+2026-05-09 22:43:08,410 - INFO - Sistema iniciado
+2026-05-09 22:43:13,861 - ERROR - Error cliente: Complete todos los campos
+2026-05-09 22:43:24,829 - ERROR - Error cliente: Teléfono inválido
+2026-05-09 22:43:28,959 - INFO - Cliente registrado: sdfa
+2026-05-09 22:43:42,502 - INFO - Servicio creado: fassa
+2026-05-09 22:43:45,933 - INFO - Reserva creada | Cliente: sdfa | Servicio: fassa
+2026-05-09 22:45:03,602 - INFO - Sistema iniciado
+2026-05-09 22:47:26,176 - INFO - Sistema iniciado
+2026-05-09 22:47:28,029 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 22:47:28,030 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 22:47:28,030 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 22:47:28,030 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 22:47:28,030 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 22:47:28,030 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 22:47:28,031 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 22:47:28,031 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 22:47:35,617 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 22:47:35,617 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 22:47:35,617 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 22:47:35,618 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 22:47:35,618 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 22:47:35,618 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 22:47:35,618 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 22:47:35,618 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 22:50:42,708 - INFO - Sistema iniciado
+2026-05-09 22:51:05,492 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 22:51:05,492 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 22:51:05,493 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 22:51:05,493 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 22:51:05,493 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 22:51:05,493 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 22:51:05,493 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 22:51:05,493 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 22:51:52,896 - INFO - Sistema iniciado
+2026-05-09 22:53:33,489 - INFO - Sistema iniciado
+2026-05-09 22:53:37,352 - INFO - Sistema iniciado
+2026-05-09 22:53:41,625 - INFO - Sistema iniciado
+2026-05-09 22:53:54,800 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 22:53:54,801 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 22:53:54,801 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 22:53:54,801 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 22:53:54,801 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 22:53:54,801 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 22:53:54,801 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 22:53:54,801 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 22:54:35,195 - INFO - Cliente registrado: gimy
+2026-05-09 22:54:53,336 - INFO - Servicio creado: carro
+2026-05-09 22:55:04,503 - INFO - Reserva creada | Cliente: gimy | Servicio: Computador Gamer
+2026-05-09 22:55:28,443 - INFO - Reserva creada | Cliente: gimy | Servicio: Computador Gamer
+2026-05-09 22:55:35,395 - INFO - Reserva creada | Cliente: gimy | Servicio: Sala VIP
+2026-05-09 22:55:45,734 - INFO - Reserva creada | Cliente: gimy | Servicio: Computador Gamer
+2026-05-09 22:55:57,784 - INFO - Sistema iniciado
+2026-05-09 22:56:11,033 - INFO - Cliente registrado: gimy
+2026-05-09 22:56:26,305 - INFO - Servicio creado: carro
+2026-05-09 22:56:32,806 - INFO - Reserva creada | Cliente: gimy | Servicio: carro
+2026-05-09 22:56:39,477 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 22:56:39,477 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 22:56:39,477 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 22:56:39,478 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 22:56:39,478 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 22:56:39,478 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 22:56:39,478 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 22:56:39,478 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 22:56:52,129 - INFO - Reserva creada | Cliente: Laura | Servicio: carro
+2026-05-09 22:56:59,151 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala Error
+2026-05-09 22:57:14,158 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala Error
+2026-05-09 22:57:31,785 - INFO - Reserva creada | Cliente: Steven | Servicio: carro
+2026-05-09 22:57:49,100 - INFO - Reserva creada | Cliente: gimy | Servicio: carro
+2026-05-09 22:58:04,251 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala Error
+2026-05-09 23:00:07,831 - INFO - Sistema iniciado
+2026-05-09 23:00:11,363 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 23:00:11,364 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 23:00:11,364 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 23:00:11,364 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 23:00:11,364 - ERROR - SIMULACIÓN ERROR Reserva inválida: Cliente inválido
+2026-05-09 23:00:11,364 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 23:00:11,365 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 23:00:11,365 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 23:00:11,365 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 23:00:20,849 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala VIP
+2026-05-09 23:00:29,947 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala Error
+2026-05-09 23:00:58,265 - INFO - Reserva creada | Cliente: Laura | Servicio: Sala VIP
+2026-05-09 23:01:08,877 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala Error
+2026-05-09 23:02:20,616 - INFO - Sistema iniciado
+2026-05-09 23:02:23,487 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 23:02:23,487 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 23:02:23,487 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 23:02:23,487 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 23:02:23,488 - ERROR - SIMULACIÓN ERROR Reserva inválida: Cliente inválido
+2026-05-09 23:02:23,488 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 23:02:23,488 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 23:02:23,488 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 23:02:23,488 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 23:02:30,051 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala VIP
+2026-05-09 23:02:57,449 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 23:02:57,449 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 23:02:57,449 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 23:02:57,449 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 23:02:57,449 - ERROR - SIMULACIÓN ERROR Reserva inválida: Cliente inválido
+2026-05-09 23:02:57,450 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 23:02:57,450 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 23:02:57,450 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 23:02:57,450 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 23:03:08,615 - INFO - Reserva creada | Cliente: Steven | Servicio: Computador Gamer
+2026-05-09 23:03:16,735 - INFO - Sistema iniciado
+2026-05-09 23:03:18,681 - INFO - SIMULACIÓN -> Cliente válido registrado
+2026-05-09 23:03:18,681 - ERROR - SIMULACIÓN ERROR Cliente inválido: Nombre vacío
+2026-05-09 23:03:18,681 - INFO - SIMULACIÓN -> Servicio válido creado
+2026-05-09 23:03:18,681 - INFO - SIMULACIÓN -> Reserva exitosa
+2026-05-09 23:03:18,681 - ERROR - SIMULACIÓN ERROR Reserva inválida: Cliente inválido
+2026-05-09 23:03:18,681 - INFO - SIMULACIÓN -> Segundo cliente válido
+2026-05-09 23:03:18,682 - INFO - SIMULACIÓN -> Segundo servicio válido
+2026-05-09 23:03:18,682 - INFO - SIMULACIÓN -> Segunda reserva exitosa
+2026-05-09 23:03:18,682 - ERROR - SIMULACIÓN ERROR Matemático: division by zero
+2026-05-09 23:03:25,775 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala VIP
+2026-05-09 23:03:32,455 - INFO - Reserva creada | Cliente: Steven | Servicio: Sala Error
+2026-05-09 23:04:55,945 - INFO - Sistema iniciado
+2026-05-09 23:05:32,298 - ERROR - Error cliente: Teléfono inválido
+2026-05-09 23:05:41,313 - INFO - Cliente registrado: gimy
+2026-05-09 23:06:24,918 - INFO - Servicio creado: fsfgfs
+2026-05-09 23:06:29,580 - ERROR - Error reserva: Seleccione un servicio
+2026-05-09 23:07:00,350 - INFO - Reserva creada | Cliente: gimy | Servicio: fsfgfs
+2026-05-09 23:08:13,844 - INFO - Sistema iniciado
+2026-05-09 23:08:39,726 - INFO - Sistema iniciado
+2026-05-09 23:09:39,906 - INFO - Sistema iniciado
+2026-05-09 23:10:12,313 - INFO - Sistema iniciado
+2026-05-09 23:12:32,720 - INFO - Sistema iniciado
+2026-05-09 23:13:10,268 - INFO - Sistema iniciado
+2026-05-09 23:17:39,730 - INFO - Sistema iniciado
+2026-05-09 23:19:14,491 - INFO - Sistema iniciado
+2026-05-09 23:34:38,404 - INFO - Sistema iniciado
+2026-05-09 23:35:01,562 - INFO - Cliente registrado: eraer
+2026-05-09 23:35:12,295 - ERROR - Error servicio: Seleccione un tipo
+2026-05-09 23:35:32,993 - ERROR - Error servicio: Seleccione un tipo
+2026-05-09 23:35:48,181 - INFO - Servicio creado: fsdf
+2026-05-09 23:35:53,067 - INFO - Reserva creada | Cliente: eraer | Servicio: fsdf
+2026-05-09 23:44:16,340 - INFO - Sistema iniciado
+2026-05-09 23:44:26,400 - INFO - Servicio creado: sfsdf
+2026-05-09 23:44:43,680 - INFO - Servicio creado: fsdf
+2026-05-09 23:46:25,770 - INFO - Sistema iniciado
+2026-05-09 23:47:02,793 - INFO - Sistema iniciado
+2026-05-09 23:47:13,741 - INFO - Sistema iniciado
+2026-05-09 23:47:57,075 - INFO - Sistema iniciado
+2026-05-09 23:48:12,914 - INFO - Sistema iniciado
+2026-05-09 23:48:35,905 - INFO - Sistema iniciado
+2026-05-09 23:48:57,675 - INFO - Sistema iniciado
+2026-05-09 23:49:10,746 - INFO - Sistema iniciado
+2026-05-09 23:49:46,453 - INFO - Sistema iniciado
+2026-05-09 23:50:53,817 - INFO - Sistema iniciado
+2026-05-09 23:51:47,301 - INFO - Sistema iniciado
+2026-05-09 23:51:58,359 - INFO - Servicio creado: fseafdsa
+2026-05-09 23:58:38,623 - INFO - Sistema iniciado
+2026-05-10 00:01:58,582 - INFO - Sistema iniciado
+2026-05-10 00:02:01,456 - INFO - Sistema iniciado
+2026-05-10 00:03:30,308 - INFO - Sistema iniciado
+2026-05-10 00:03:55,842 - INFO - Sistema iniciado
+2026-05-10 00:04:11,829 - INFO - Sistema iniciado
+2026-05-10 00:04:44,857 - INFO - Sistema iniciado
+2026-05-10 00:04:54,440 - INFO - Servicio creado: sef
+2026-05-10 00:26:43,486 - INFO - Sistema iniciado
+2026-05-10 00:26:55,277 - INFO - Servicio creado: fgfg
+2026-05-11 18:48:45,854 - INFO - Sistema iniciado
+2026-05-11 18:50:39,701 - INFO - Sistema iniciado
+2026-05-11 19:00:02,171 - INFO - Sistema iniciado
